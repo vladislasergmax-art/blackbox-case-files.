@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090c12">
+  <title>BLACKBOX: CASE FILES</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">B</span><div><b>BLACKBOX</b><small>CASE FILES / DIVISION 09</small></div></div>
+      <div class="top-meta"><span class="live-dot"></span><span>ОПЕРАТИВНЫЙ РЕЖИМ</span><b id="clock">08:00</b></div>
+    </header>
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="agent-card"><div class="avatar">А</div><div><b>АГЕНТ 014</b><small>Полевое управление</small></div><span class="status">АКТИВЕН</span></div>
+        <nav>
+          <button class="nav-btn active" data-tab="map"><span>⌖</span> Карта города</button>
+          <button class="nav-btn" data-tab="case"><span>▤</span> Текущее дело</button>
+          <button class="nav-btn" data-tab="archive"><span>▣</span> Архив материалов</button>
+          <button class="nav-btn" data-tab="board"><span>⌘</span> Доска связей</button>
+          <button class="nav-btn" data-tab="operator"><span>☎</span> Оператор <i id="unread"></i></button>
+        </nav>
+        <div class="sidebar-bottom"><small>СИСТЕМА ЗАЩИЩЁННОЙ СВЯЗИ</small><span>BUILD 0.1.0 // LOCAL</span></div>
+      </aside>
+      <section class="workspace">
+        <div class="page-head"><div><div class="eyebrow" id="eyebrow">ГОРОД / СХЕМА ОБЪЕКТОВ</div><h1 id="page-title">Карта города</h1></div><div class="case-chip"><span>АКТИВНОЕ ДЕЛО</span><b>№001 / ПОСЛЕДНИЙ СИГНАЛ</b></div></div>
+        <div id="view"></div>
+      </section>
+      <aside class="right-rail">
+        <div class="rail-title">ОПЕРАТИВНАЯ СВОДКА <span class="live-dot"></span></div>
+        <div class="time-card"><small>МЕСТНОЕ ВРЕМЯ</small><strong id="rail-clock">08:00</strong><span>ПОНЕДЕЛЬНИК · 14 ОКТЯБРЯ</span></div>
+        <div class="rail-section"><small>ЗАДАЧИ</small><div class="task"><span class="task-check">01</span><div><b>Установить маршрут</b><p>Последние перемещения пропавшего</p></div></div><div class="task"><span class="task-check">02</span><div><b>Проверить показания</b><p>Сверить слова свидетелей</p></div></div></div>
+        <div class="rail-section"><small>ПОСЛЕДНЕЕ ОБНОВЛЕНИЕ</small><div class="update"><span class="update-dot"></span><p id="latest-update">Оператор ожидает ваших поручений.</p></div></div>
+        <button class="operator-call" data-tab="operator">☎ СВЯЗАТЬСЯ С ОПЕРАТОРОМ</button>
+      </aside>
+    </main>
+    <div id="modal-root"></div>
+    <div id="toast" class="toast"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

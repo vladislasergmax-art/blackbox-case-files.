@@ -1,0 +1,6 @@
+{
+  "appId": "com.blackbox.casefiles",
+  "appName": "BLACKBOX",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
