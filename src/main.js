@@ -1,4 +1,11 @@
 import './style.css';
+import { Capacitor } from '@capacitor/core';
+import { StatusBar } from '@capacitor/status-bar';
+
+// Hide Android's system status bar when the game starts.
+if (Capacitor.isNativePlatform()) {
+  StatusBar.hide().catch(() => {});
+}
 
 const state = {
   tab: 'map', minutes: 0, found: [], mapX: 0, mapY: 0, mapScale: 1, messages: [
