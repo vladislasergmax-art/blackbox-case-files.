@@ -1,0 +1,1 @@
+{"name":"wave-music","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build"},"dependencies":{"@capacitor/android":"^7.6.1","@capacitor/core":"^7.6.1"},"devDependencies":{"@capacitor/cli":"^7.6.1","vite":"^6.4.1"}}
